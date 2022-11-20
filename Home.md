@@ -13,4 +13,4 @@ Defines (833 is Heart Rate Sensor, same as thermometer, OS doesn't have that man
 
 When redefining BT_GATT_CHARACTERISTIC BLE needs re-pairing. It's better to leave BLE device unpaired.
 
-Merging test_slow_i2c kind of helped for the screen (mostly), but I'm still getting either reboots or USB reinitialisaion every few seconds.
+Merging test_slow_i2c kind of helped for the screen (mostly), but I'm still getting either reboots or USB init every few seconds.
